@@ -6,7 +6,7 @@ My background spans software development, nonprofit leadership, and music techno
 
 ## Featured Projects
 
-### [Liminal — Community Operations Platform](https://github.com/christopheralagna/Liminal-Website-Revision)
+### [Liminal — Community Operations Platform](https://github.com/christopheralagna/liminal-community-platform)
 
 A full-stack web application and historical archive for Liminal Community Center & Cafe, a nonprofit community space I co-founded and directed.
 
